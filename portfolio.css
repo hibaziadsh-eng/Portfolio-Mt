@@ -1,0 +1,204 @@
+        body {
+            background-color: #d1eef9;
+            text-align: center;
+            margin: 37px -8px;
+
+        }
+
+        header {
+            background: linear-gradient(to bottom, transparent 40%, #d1eef9 100%),
+                url("images/city.jfif");
+            background-size: cover;
+            background-position: center;
+            margin-bottom: -30px;
+            padding: 10px;
+        }
+
+        h1 {
+            text-align: center;
+            color: rgb(255, 255, 255);
+
+            height: 70vh;
+            font-size: 42px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #000000;
+            color: white;
+            align-items: center;
+            padding: 10px;
+            width: 100%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            box-sizing: border-box;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        .logo {
+            width: 100px;
+            height: 100px;
+            position: fixed;
+            left: 10px;
+            top: 50px;
+        }
+
+        nav .links {
+            display: flex;
+            gap: 60px;
+        }
+
+        .about {
+            background-color: #ffffff;
+            border-radius: 13px;
+            padding: 30px 10px 10px 10px;
+            margin: 30px auto;
+            width: 75%;
+        }
+
+        .skills {
+            background-color: #ffffff;
+            border-radius: 13px;
+            padding: 30px 10px 10px 10px;
+            margin: 30px auto;
+            width: 75%;
+
+        }
+
+        .s1 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            justify-content: center;
+        }
+         .s2 {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            justify-content: center;
+        }
+
+        .achive {
+            width: 75%;
+            background-color: #ffffff;
+            border-radius: 13px;
+            padding: 30px 10px 10px 10px;
+            margin: 30px auto;
+        }
+
+        .hobies {
+            width: 75%;
+            background-color: #ffffff;
+            border-radius: 13px;
+            padding: 30px 10px 10px 10px;
+            margin: 30px auto;
+        }
+
+        .lang {
+            width: 75%;
+            background-color: #ffffff;
+            border-radius: 13px;
+            padding: 30px 10px 10px 10px;
+            margin: 30px auto;
+        }
+
+        .games {
+            width: 75%;
+            background-color: #ffffff;
+            border-radius: 13px;
+            padding: 30px 10px 10px 10px;
+            margin: 30px auto;
+        }
+
+
+
+        .contact {
+            width: 75%;
+            background-color: #ffffff;
+            border-radius: 13px;
+            padding: 30px 10px 10px 10px;
+            margin: 30px auto;
+        }
+
+
+
+        .social {
+            padding: 10px;
+            border-radius: 13px;
+            text-align: center;
+            width: 100px;
+            transition: 0.3s ease-in;
+            margin: auto;
+        }
+
+        .social:hover {
+            transform: translate(0px, -3px) scale(1.02);
+            box-shadow: 1px 4px 12px rgba(65, 189, 224, 0.642);
+        }
+
+
+        .social a {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            text-decoration: none;
+            color: black;
+        }
+
+        svg {
+            width: 24px;
+            height: 24px;
+        }
+
+        main img {
+            width: 100px;
+            height: 90px;
+            border-radius: 13px;
+            transition: 0.3s ease-in;
+            box-shadow: 2px 4px 12px rgba(65, 190, 224, 0.922);
+            object-fit: fill;
+        }
+
+        main img:hover {
+            transform: translate(-1px, -7px) scale(1.04);
+            box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        @media(max-width:850px) {
+            .s1 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+.s2 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .a1 {
+                display: none;
+            }
+        }
+
+        @media(max-width:420px) {
+            .s1 {
+                grid-template-columns: 1fr;
+            }
+.s2 {
+                grid-template-columns: 1fr;
+            }
+            nav {
+                display: none;
+            }
+
+            body {
+                margin: 0px -8px;
+            }
+        }
